@@ -1,5 +1,5 @@
 # Hiền Nương Farm — Press & Evidence Bank
-Updated: 2026-10-14
+Updated: 2026-12-04
 
 Purpose: source bank for the future `/bao-chi/` page and website fact-checking.
 
@@ -64,6 +64,10 @@ Purpose: source bank for the future `/bao-chi/` page and website fact-checking.
   https://vietnamnet.vn/an-giang-phu-nu-khmer-thay-doi-cuoc-song-nho-trong-nam-moi-den-2340268.html
   24/01/2025. Short piece: closed circular model, use of agricultural by-products, plans to invest in freeze-drying / deep-freezing aimed at export. Dated figure: hơn 20 lao động nữ Khmer.
   Use: circular model / Khmer women's employment. Export plans are plans, not achievements.
+- Nữ giám đốc Khmer trồng nấm tuần hoàn, tạo sinh kế cho hàng chục phụ nữ
+  https://vietnamnet.vn/giam-doc-nguoi-khmer-trong-nam-tuan-hoan-tao-sinh-ke-cho-phu-nu-dong-bao-2578134.html
+  27/11/2026 (Nội dung chuyên đề; no byline, photos Đình Tuyến). Circular model from by-products, HTX Nông nghiệp Tà Đảnh founded 2020, training for Khmer women, Bằng khen of the Chủ tịch UBND tỉnh An Giang (2026). Dated figures: 40–50 kg nấm mối đen/ngày, 200.000–250.000 đồng/kg, doanh thu hàng tỷ đồng/năm, 30 lao động thường xuyên (cao điểm 60), thu nhập 6–9 triệu đồng/tháng.
+  Use: Khmer women's employment / circular model. Freeze-drying and export are plans.
 
 ### Gia đình Online (Miền Tây)
 - Nấm mối Nàng Nương: Mô hình nông nghiệp bền vững gắn kết cộng đồng
@@ -133,6 +137,14 @@ https://www.hoinongdan.org.vn/trung-uong-hoi/chu-tich-t-u-hoi-nong-dan-viet-nam-
 - Student–business communication collaboration with Hiền Nương Farm
   https://daihoc.fpt.edu.vn/en/student-experience/student-activities/Students-from-FPT-University%27s-Can-Tho-campus-sign-a-cooperation-agreement-with-a-business-to-implement-communication-activities./
   Category: Hợp tác & cộng đồng.
+
+### Nông nghiệp và Môi trường
+- Nữ giáo viên vùng biên Bảy Núi biến rơm rạ thành nấm quý
+  https://nongnghiepmoitruong.vn/nu-giao-vien-vung-bien-bay-nui-bien-rom-ra-thanh-nam-quy-d843182.html
+  26/11/2026 (Tái cơ cấu Nông nghiệp; Lê Hoàng Vũ). Names Trang trại nông nghiệp Hiền Nương (thương hiệu Nương Farm) and HTX Nông nghiệp Tà Đảnh; teacher at THCS Tà Đảnh; started 2019 with her husband; closed loop with trùn quế; mushroom houses under rooftop solar; chà bông nấm mối; 3 OCOP 3-star products. Dated figures: khoảng 2 ha, điện mặt trời 2MW, hơn 200 triệu đồng/tháng bán điện, năng suất +30–40%, khoảng 30 lao động (80% phụ nữ Khmer).
+  Use: founder journey / solar + circular model.
+  Repost (count with this article, not separately): Việt Báo, 27/11/2026
+  https://vietbao.vn/nu-giao-vien-vung-bien-bay-nui-bien-rom-ra-thanh-nam-quy-617314.html
 
 ### Nông nghiệp Hữu cơ
 - Từ trại nấm nhỏ đến danh hiệu Nông dân Việt Nam xuất sắc 2025

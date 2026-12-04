@@ -1,5 +1,84 @@
 ---
 press:
+  - outlet: VietNamNet
+    headline: Nữ giám đốc Khmer trồng nấm tuần hoàn, tạo sinh kế cho hàng chục phụ nữ
+    intro: Mô hình trồng nấm tuần hoàn từ phụ phẩm nông nghiệp của chị Châu Thị Nương, Giám đốc Hợp tác xã Nông nghiệp Tà Đảnh (xã Cô Tô), và việc làm cho phụ nữ Khmer tại địa phương.
+    lede: Từ mô hình trồng nấm mối theo hướng tuần hoàn, chị Châu Thị Nương, người Khmer ở An Giang, xây dựng cơ sở sản xuất nấm sạch, tạo việc làm và thu nhập ổn định cho hàng chục lao động, trong đó phần lớn là phụ nữ dân tộc thiểu số.
+    photo:
+      caption: Chị Châu Thị Nương khởi nghiệp thành công với mô hình trồng nấm sạch theo hướng nông nghiệp tuần hoàn.
+      credit: Đình Tuyến/VietNamNet
+      alt: Chị Châu Thị Nương đeo khẩu trang xanh, mặc áo thun nâu, kiểm tra những cây nấm mọc trên bịch phôi trong nhà trồng nấm
+      file: vnn-khmer-nuong
+      origin: https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/27/w-nam-moi00-03-17-05still003-3043.jpg
+      position: 70% 40%
+      sizes: 640x317 1280x633
+    gallery:
+      - caption: Mô hình trồng nấm của chị Nương tạo việc làm thường xuyên cho nhiều phụ nữ Khmer tại địa phương, giúp cải thiện thu nhập và ổn định cuộc sống.
+        credit: Đình Tuyến/VietNamNet
+        alt: Hai lao động mặc áo đồng phục nâu, đeo khẩu trang, thu hái nấm trên những dãy kệ bịch phôi; người phía trước xách rổ nhựa xanh
+        file: vnn-khmer-lao-dong
+        origin: https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/11/27/w-nam-moi00-05-03-20still009-3046.jpg
+        sizes: 640x317 1280x633
+    quote: Phụ nữ Khmer có đức tính hiền hòa, nhiệt tình và cần cù, dù trình độ chuyên môn ban đầu còn hạn chế. Tôi tổ chức các lớp tập huấn, hướng dẫn từng công đoạn để chị em nắm vững quy trình.
+    points:
+      - Năm 2019, chị Nương bắt đầu tìm tòi, học kỹ thuật trồng nấm sạch; sau nấm mối đen, chị mở rộng sang nấm bào ngư, linh chi và đông trùng hạ thảo.
+      - Rơm rạ, thân cây ngô, cám bắp, cám gạo được phối trộn làm phôi; phôi nấm sau thu hoạch được ủ phân hoặc làm thức ăn cho trùn quế, phân trùn quế dùng bón cây trồng.
+      - Chị Nương hướng dẫn kỹ thuật trồng, chăm sóc nấm cho những phụ nữ muốn làm mô hình tại nhà.
+      - Chị Châu Thị Nương được Chủ tịch UBND tỉnh An Giang tặng bằng khen vì thành tích trong hoạt động sản xuất kinh doanh năm 2026.
+    date: 2026-11-27
+    featured: true
+    kind: article
+    slug: nu-giam-doc-khmer-trong-nam-tuan-hoan
+    source: Checked 04.12.2026. No byline on the page; photographs credited Đình Tuyến. Output, price, revenue and workforce figures in the article are left out (see header).
+    url: https://vietnamnet.vn/giam-doc-nguoi-khmer-trong-nam-tuan-hoan-tao-sinh-ke-cho-phu-nu-dong-bao-2578134.html
+  - outlet: Báo Nông nghiệp và Môi trường
+    headline: Nữ giáo viên vùng biên Bảy Núi biến rơm rạ thành nấm quý
+    byline: Lê Hoàng Vũ
+    intro: Từ bục giảng Trường THCS Tà Đảnh đến mô hình trồng nấm dược liệu tuần hoàn dưới mái điện mặt trời của Nương Farm ở xã Cô Tô.
+    lede: Rời bục giảng, chị Châu Thị Nương phát triển hiệu quả mô hình trồng nấm dược liệu kết hợp điện mặt trời ở vùng Bảy Núi (An Giang).
+    photo:
+      caption: Chị Châu Thị Nương chăm sóc, tưới phun sương cho phôi nấm linh chi tai to.
+      credit: Lê Hoàng Vũ/Báo Nông nghiệp và Môi trường
+      alt: Chị Châu Thị Nương mặc đồ bảo hộ xanh đậm, đeo găng tay hồng, cầm vòi phun sương tưới những kệ phôi nấm linh chi
+      file: nnmt-bay-nui-linh-chi
+      origin: https://i.ex-cdn.com/nongnghiepmoitruong.vn/files/content/2026/11/26/anh-1-141109_273-141109-173032.jpg
+      position: 75% 40%
+      sizes: 640x387 1200x725
+    gallery:
+      - caption: Chị Nương giới thiệu sản phẩm nấm mối đen tươi đóng khay hút chân không và nấm mối đen sấy khô.
+        credit: Lê Hoàng Vũ/Báo Nông nghiệp và Môi trường
+        alt: Chị Nương mặc áo dài đỏ, ngồi bên bàn, nâng khay nấm mối đen tươi hút chân không cạnh hộp nấm mối đen sấy
+        file: nnmt-bay-nui-nam-moi
+        origin: https://i.ex-cdn.com/nongnghiepmoitruong.vn/files/content/2026/11/26/anh-2-141110_719-141110-173033.jpg
+        sizes: 640x421 1200x790
+      - caption: Lao động nữ dân tộc Khmer tại vùng Bảy Núi thực hiện công đoạn đóng bịch phôi nấm.
+        credit: Lê Hoàng Vũ/Báo Nông nghiệp và Môi trường
+        alt: Nhiều lao động nữ mặc đồng phục xanh đậm, đeo găng tay hồng, ngồi trên sàn xưởng đóng giá thể vào bịch phôi nấm
+        file: nnmt-bay-nui-dong-bich
+        origin: https://i.ex-cdn.com/nongnghiepmoitruong.vn/files/content/2026/11/26/anh-4-141113_6-141113-173035.jpg
+        sizes: 640x421 1200x790
+      - caption: Hệ thống điện năng lượng mặt trời áp mái được lắp đặt ở khu vực nhà nấm của trang trại.
+        credit: Lê Hoàng Vũ/Báo Nông nghiệp và Môi trường
+        alt: Những tấm pin mặt trời lắp trên mái tôn đỏ của nhà nấm, phía sau là vườn chuối và cây xanh
+        file: nnmt-bay-nui-dien-mat-troi
+        origin: https://i.ex-cdn.com/nongnghiepmoitruong.vn/files/content/2026/11/26/anh-7-141117_940-141119-173037.jpg
+        sizes: 640x368 1200x690
+    points:
+      - Chị Châu Thị Nương là Giám đốc HTX Nông nghiệp Tà Đảnh, đồng thời là chủ Trang trại nông nghiệp Hiền Nương (thương hiệu Nương Farm) ở xã Cô Tô; chị từng là giáo viên tại Trường THCS Tà Đảnh.
+      - Từ năm 2019, chị Nương quyết định rẽ hướng, cùng chồng nghiên cứu chuyên sâu về kỹ thuật nuôi trồng nấm sạch.
+      - Rơm rạ, cám bắp, mạt cưa được phối trộn làm giá thể; bã phôi nấm làm thức ăn cho trùn quế, phân trùn quế quay về bón cho đồng ruộng, vườn cây ăn trái.
+      - Nhà nấm dưới mái điện mặt trời duy trì nhiệt độ 28 - 29 độ C ngay cả khi ngoài trời nắng gắt 35 độ C.
+      - Với nấm mối đen, bên cạnh sản phẩm tươi đóng khay hút chân không, chị áp dụng công nghệ sấy thăng hoa và chế biến thành chà bông nấm mối.
+      - 'HTX Nông nghiệp Tà Đảnh có 3 sản phẩm đạt chuẩn OCOP 3 sao: nấm linh chi tai to, đông trùng hạ thảo Sơn Dược và nấm mối Nàng Nương.'
+    alternates:
+      - outlet: Việt Báo
+        url: https://vietbao.vn/nu-giao-vien-vung-bien-bay-nui-bien-rom-ra-thanh-nam-quy-617314.html
+    date: 2026-11-26
+    featured: true
+    kind: article
+    slug: nu-giao-vien-vung-bien-bay-nui-bien-rom-ra-thanh-nam-quy
+    source: Checked 04.12.2026. Section Tái cơ cấu Nông nghiệp. Việt Báo reposted it on 27.11.2026 with a link to this original. Area, solar capacity, revenue, yield and workforce figures in the article are left out (see header).
+    url: https://nongnghiepmoitruong.vn/nu-giao-vien-vung-bien-bay-nui-bien-rom-ra-thanh-nam-quy-d843182.html
   - outlet: Báo Tin tức và Dân tộc – TTXVN
     headline: Biến giấc mơ “NetZero” từ trang trại nấm
     byline: Thanh Liêm – Công Mạo/TTXVN
